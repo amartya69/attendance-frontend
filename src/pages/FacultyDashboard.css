@@ -1,0 +1,315 @@
+/* General Dashboard Layout */
+.dashboard.faculty {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  color: #fff;
+
+  /* Matching Homepage Gradient */
+  background: linear-gradient(135deg, #1a0033 0%, #3b0066 50%, #4b0082 100%);
+}
+
+/* Layout for sidebar and main content */
+.faculty-layout {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Sidebar Menu */
+.faculty-menu {
+  list-style: none;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  color: #000; /* make sidebar text black */
+  flex-shrink: 0; /* sidebar stays fixed */
+}
+
+.faculty-menu li {
+  padding: 12px 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  transition: all 0.2s ease-in-out;
+  color: #000;
+}
+
+.faculty-menu li:hover {
+  color: #3f72af;
+  background-color: #f1f6fb;
+  border-radius: 6px;
+}
+
+/* Logout Button */
+.logout-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #3f72af;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.logout-btn:hover {
+  background: #2c5aa0;
+}
+
+/* ==============================
+   Main Content Area (Timetable + QR)
+   ============================== */
+.faculty-content {
+  flex: 1; /* take full remaining width */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Timetable Card */
+.timetable-card {
+  width: 100%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+  color: #000;
+
+  /* ✅ Contain table */
+  overflow-x: auto;
+}
+
+.timetable-card h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #3f72af;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #e4ebf5;
+  padding-bottom: 6px;
+}
+
+/* Table Styling */
+.timetable-card table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #000;
+
+  /* ✅ Keep table neat */
+  table-layout: fixed;
+}
+
+.timetable-card th,
+.timetable-card td {
+  padding: 12px 10px;
+  border: 1px solid #e0e6ed;
+
+  /* ✅ Prevent overflow */
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+.timetable-card th {
+  background: #f1f6fb;
+  font-weight: 600;
+  color: #333;
+}
+
+.timetable-card td {
+  background: #fff;
+}
+
+/* Clickable Cell */
+.clickable-cell {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.clickable-cell:hover {
+  background: #eaf3fc;
+}
+
+/* QR Code Section */
+.qr-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  color: #000;
+  width: 100%;
+}
+
+.qr-section h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #3f72af;
+  margin-bottom: 15px;
+}
+
+.qr-section p {
+  font-size: 0.95rem;
+  color: #444;
+  margin: 5px 0;
+}
+
+/* ============================= */
+/* QR Code Modal Styles          */
+/* ============================= */
+.qr-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.qr-modal {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 350px;
+  max-width: 90%;
+  text-align: center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+  animation: fadeInScale 0.3s ease-in-out;
+  color: #000;
+}
+
+.qr-modal h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #3f72af;
+  margin-bottom: 15px;
+}
+
+.qr-modal p {
+  font-size: 0.95rem;
+  color: #444;
+  margin: 8px 0;
+}
+
+.qr-modal button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #3f72af;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.qr-modal button:hover {
+  background: #2c5aa0;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ✅ Common card style (applied to timetable & student records) */
+.faculty-content .timetable-card,
+.faculty-content .attendance-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  color: #222;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* ✅ Headings inside both cards */
+.faculty-content .timetable-card h2,
+.faculty-content .attendance-card h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #4b0082; /* purple accent */
+  margin: 0 0 14px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f1f1f6;
+}
+
+/* ✅ Student records list inside white card */
+.attendance-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.attendance-card li {
+  background: #fafafa;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  color: #333;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.attendance-card li:hover {
+  background: #f3f8ff;
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* ✅ Table inside student records (white box style) */
+.attendance-card table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  margin-top: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.attendance-card th,
+.attendance-card td {
+  padding: 10px 12px;
+  border: 1px solid #f0f0f0;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.attendance-card th {
+  background: #f6f2fb;
+  color: #4b0082;
+  font-weight: 700;
+}
+
+.attendance-card td {
+  color: #333;
+}
+
+/* ✅ Zebra effect */
+.attendance-card tbody tr:nth-child(even) td {
+  background: #fafafa;
+}

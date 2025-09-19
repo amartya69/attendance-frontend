@@ -1,0 +1,177 @@
+/* Timetable.css */
+.timetable-section {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Dept & course buttons */
+.dept-buttons,
+.course-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+.dept-btn,
+.course-btn {
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.dept-btn:hover,
+.course-btn:hover {
+  background: #e0e0e0;
+}
+
+.dept-btn.active,
+.course-btn.active {
+  background: #4a90e2;
+  color: white;
+  border-color: #4a90e2;
+}
+
+/* Timetable table */
+.timetable-table {
+  margin-top: 15px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.timetable-table th,
+.timetable-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.day-cell {
+  font-weight: bold;
+  background: #f4f6f9;
+}
+
+/* Period headers */
+.period-header {
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.period-header:hover {
+  background: #eef3ff;
+}
+
+.period-label {
+  font-weight: bold;
+}
+
+.period-time {
+  font-size: 12px;
+  color: #555;
+}
+
+.period-hint {
+  font-size: 10px;
+  color: #999;
+}
+
+/* Timetable cells */
+.timetable-cell {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.timetable-cell:hover {
+  background: #f9f9f9;
+}
+
+.empty-cell {
+  color: #bbb;
+  font-style: italic;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  max-width: 95%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.modal h3 {
+  margin-top: 0;
+}
+
+.modal label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.modal input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Modal actions */
+.modal-actions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-save {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn-cancel {
+  background: #6c757d;
+  color: #fff;
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: #fff;
+}
+
+.delete-confirm-text {
+  font-size: 12px;
+  color: #d9534f;
+  align-self: center;
+  margin-right: auto;
+}

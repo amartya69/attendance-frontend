@@ -1,0 +1,196 @@
+/* =========================== */
+/* General Navbar Styling      */
+/* =========================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0a0a23 !important;  /* Dark navy/purple */
+  padding: 14px 28px;
+  color: white;
+  position: relative;
+  z-index: 1000;
+}
+
+/* =========================== */
+/* Logo                        */
+/* =========================== */
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 42px;   /* neat size */
+  width: auto;
+  margin-right: 12px;
+}
+
+.logo-text {
+  font-family: 'Montserrat', sans-serif; /* ensure bold works */
+  font-size: 36px;   /* big */
+  font-weight: 900;  /* extra bold */
+  color: white;
+  line-height: 1;
+  letter-spacing: 1px;
+}
+
+/* =========================== */
+/* Desktop Navigation Links    */
+/* =========================== */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  position: relative; /* for underline */
+}
+
+.nav-links li a:hover {
+  color: #9b59b6; /* Purple hover */
+}
+
+/* Smooth hover underline effect */
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #9b59b6;
+  transition: width 0.3s ease;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* =========================== */
+/* Buttons                     */
+/* =========================== */
+.auth-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border: 1px solid white;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white !important;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: #0a0a23 !important;
+}
+
+.signup {
+  background: #9b59b6; /* Purple */
+  border: none;
+  color: white !important;
+}
+
+.signup:hover {
+  background: #8e44ad;
+  color: white !important;
+}
+
+/* =========================== */
+/* Hamburger (Mobile only)     */
+/* =========================== */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+  color: white;
+}
+
+/* =========================== */
+/* Mobile Menu                 */
+/* =========================== */
+.mobile-menu {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  background: #0a0a23 !important;
+  padding: 20px;
+  display: none;
+  flex-direction: column;
+  gap: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 999;
+}
+
+.mobile-menu.active {
+  display: flex;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.mobile-menu a:hover {
+  color: #9b59b6;
+}
+
+.mobile-auth {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.mobile-auth .btn {
+  color: white !important;
+}
+
+.mobile-auth .signup {
+  background: #9b59b6;
+  border: none;
+  color: white !important;
+}
+
+.mobile-auth .signup:hover {
+  background: #8e44ad;
+  color: white !important;
+}
+
+/* =========================== */
+/* Responsive                  */
+/* =========================== */
+@media (max-width: 768px) {
+  .nav-links,
+  .auth-buttons {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}

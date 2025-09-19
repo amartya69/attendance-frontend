@@ -1,0 +1,50 @@
+/* Section wrapper */
+.college-section {
+  padding: 30px;
+  background: #f8f9fb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container for welcome text + image */
+.welcome-container {
+  display: flex;
+  flex-direction: column; /* stack text and image vertically */
+  align-items: center;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Welcome text */
+.welcome-text {
+  margin-bottom: 20px;
+}
+
+.welcome-text h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.welcome-text p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.welcome-text strong {
+  color: #5a3cff;
+}
+
+/* Image styling */
+.welcome-image img {
+  max-width: 80%;  /* bigger but responsive */
+  height: auto;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}

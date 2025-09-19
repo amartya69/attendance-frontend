@@ -1,0 +1,124 @@
+/* Users.css */
+
+.users-section {
+  padding: 20px;
+  background: #f7f7fb;
+  border-radius: 12px;
+  margin: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-row input,
+.form-row select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  min-width: 150px;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74,144,226,0.3);
+}
+
+.form-row button {
+  background: #4a90e2;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form-row button:hover {
+  background: #357abd;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.users-table th,
+.users-table td {
+  padding: 12px 15px;
+  border: 1px solid #eee;
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+}
+
+.users-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+.users-table td {
+  background: #fff;
+}
+
+.users-table tr:nth-child(even) td {
+  background: #fafafa;
+}
+
+.users-table button {
+  margin: 0 4px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.users-table button:hover {
+  opacity: 0.9;
+}
+
+.users-table button:first-child {
+  background: #4caf50;
+  color: white;
+}
+
+.users-table button:nth-child(2) {
+  background: #f44336;
+  color: white;
+}
+
+.users-table button:nth-child(3) {
+  background: #ff9800;
+  color: white;
+}
+
+.eye-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 14px;
+}

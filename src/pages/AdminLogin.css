@@ -1,0 +1,65 @@
+/* Admin Login Page */
+.admin-login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0033 0%, #3b0066 50%, #4b0082 100%); /* dark red theme */
+  color: white;
+  padding: 20px;
+}
+
+/* Heading */
+.admin-login-page h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Input Fields */
+.admin-login-page input {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: #2e1a1a;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.admin-login-page input::placeholder {
+  color: #bbb;
+}
+
+.admin-login-page input:focus {
+  background: #3d2323;
+  box-shadow: 0px 0px 6px rgba(138, 43, 226, 0.7); /* crimson glow */
+}
+
+/* Button */
+.admin-login-page button {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #6a0dad; /* dark red */
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.admin-login-page button:hover {
+  background: #6a0dad; /* firebrick red */
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}

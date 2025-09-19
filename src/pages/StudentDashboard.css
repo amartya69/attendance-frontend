@@ -1,0 +1,402 @@
+/* Main container */
+.student-dashboard {
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0033 0%, #3b0066 50%, #4b0082 100%);
+  color: #fff;
+}
+
+/* Heading */
+.student-dashboard h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.student-dashboard p {
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+/* Layout */
+.student-layout {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+/* Sidebar */
+.student-sidebar {
+  width: 220px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Sidebar buttons */
+.student-sidebar button {
+  padding: 12px;
+  background: #f3f0ff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  font-weight: 500;
+  color: #4b0082;
+  transition: all 0.3s ease;
+}
+
+.student-sidebar button:hover {
+  background: #4b0082;
+  color: white;
+  transform: translateX(4px);
+}
+
+/* Logout button */
+.logout-btn {
+  background: #ff4d4d !important;
+  color: white !important;
+  font-weight: bold;
+  text-align: center !important;
+}
+
+/* Timetable Card */
+.timetable-card {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  min-width: 500px; /* keep it wide like faculty */
+}
+
+.timetable-card h2 {
+  margin-bottom: 15px;
+  color: #4b0082;
+}
+
+/* Timetable Table */
+.timetable-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.timetable-card th {
+  background: #f3f0ff;
+  color: #4b0082;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.timetable-card td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+.timetable-card tr:nth-child(even) td {
+  background: #fafafa;
+}
+
+/* ✅ Attendance Card */
+.attendance-card {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  min-width: 500px; /* keep it wide */
+}
+
+.attendance-card h3 {
+  margin-bottom: 15px;
+  color: #4b0082;
+}
+
+/* Subjects list inside attendance */
+.attendance-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.attendance-card li button {
+  width: 100%;
+  padding: 12px;
+  background: #f9f9f9;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  font-weight: 500;
+  color: #4b0082;
+  transition: all 0.3s ease;
+}
+
+.attendance-card li button:hover {
+  background: #4b0082;
+  color: white;
+}
+
+/* Attendance Table inside card */
+.attendance-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.attendance-card th {
+  background: #f3f0ff;
+  color: #4b0082;
+  padding: 10px;
+  font-weight: 600;
+}
+
+.attendance-card td {
+  border: 1px solid #eee;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+.attendance-card tr:nth-child(even) td {
+  background: #fafafa;
+}
+
+/* --- Scanner Modal Styling --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.modal {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 450px;
+  max-width: 95%;
+  text-align: center;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
+  position: relative;
+  animation: popupFade 0.3s ease-in-out;
+}
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Close button (center top, blue circle) */
+.close-btn {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #3f72af;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #2c5aa0;
+  transform: translateX(-50%) scale(1.1);
+}
+
+.modal h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #3f72af;
+  margin-bottom: 15px;
+}
+
+.scanner-box {
+  width: 320px;
+  height: 320px;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 2px solid #3f72af;
+  overflow: hidden;
+  background: #000;
+}
+
+.scanner-box video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ✅ Subjects Card (wide, same style as timetable/attendance) */
+.subjects-card {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  margin-top: 20px;
+
+  /* Expanded width like faculty dashboard */
+  min-width: 500px;
+}
+
+.subjects-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #4b0082; /* purple accent */
+  margin: 0 0 14px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f1f1f6;
+}
+
+.subjects-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.subjects-card li {
+  margin-bottom: 0;
+}
+
+/* ✅ Subjects Card (fixed buttons styling) */
+.subjects-card {
+  flex: 2;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  margin-top: 20px;
+
+  min-width: 1300px;
+  max-width: 900px;
+}
+
+.subjects-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #4b0082;
+  margin: 0 0 14px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f1f1f6;
+}
+
+/* ✅ Proper button styling */
+.subjects-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.subjects-card li {
+  margin: 0;
+}
+
+.subjects-card button {
+  width: 100%;
+  padding: 12px 15px;
+  background: #f8f9ff;
+  border: 1px solid #e0e0ff;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #4b0082;
+  transition: all 0.2s ease;
+}
+
+.subjects-card button:hover {
+  background: #4b0082;
+  color: #fff;
+}
+
+/* ✅ Attendance Card */
+.attendance-card {
+  flex: 2; /* take more space next to sidebar */
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  margin-top: 20px;
+  min-width: 700px;
+  max-width: 1000px;
+}
+
+.attendance-card h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  font-weight: 1300;
+  color: #4b0082;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ✅ Attendance Table inside card */
+.attendance-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.attendance-card th {
+  background: #f3f0ff;
+  color: #4b0082;
+  padding: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.attendance-card td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+}
+
+.attendance-card tr:nth-child(even) td {
+  background: #fafafa;
+}

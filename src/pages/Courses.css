@@ -1,0 +1,72 @@
+.courses-section {
+  padding: 20px;
+}
+
+.departments-grid {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+.dept-card {
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f5f5f5;
+  transition: 0.2s;
+}
+
+.dept-card:hover {
+  background: #ddd;
+}
+
+.dept-card.active {
+  background: #4cafef;
+  color: white;
+  border-color: #4cafef;
+}
+
+.course-form {
+  margin-top: 20px;
+}
+
+.course-form input {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 250px;
+}
+
+.course-form button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  background: #4cafef;
+  color: white;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.course-form button:hover {
+  background: #3a9dd6;
+}
+
+.course-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.course-table th,
+.course-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.course-table th {
+  background: #f2f2f2;
+}

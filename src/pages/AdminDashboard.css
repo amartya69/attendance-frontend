@@ -1,0 +1,283 @@
+/* ==============================
+   Global Styles
+============================== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+  color: #2c3e50;
+}
+
+/* ==============================
+   Dashboard Layout
+============================== */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ==============================
+   Sidebar
+============================== */
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #0a0a23, #1b1b3a);
+  color: white;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 0 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.sidebar ul li {
+  padding: 14px 16px;
+  margin: 10px 0;
+  cursor: pointer;
+  background: #1e1e3f;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space for optional icons */
+  transition: all 0.3s ease;
+}
+
+.sidebar ul li:hover {
+  background: #6c5ce7;
+  transform: translateX(6px);
+}
+
+.sidebar ul li.active {
+  background: #9b59b6;
+  font-weight: 600;
+  box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.2);
+}
+
+.sidebar ul li.disabled {
+  color: #aaa;
+  background: #2e2e4f;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+/* ==============================
+   Main Content
+============================== */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background: #f4f4f9;
+  overflow-y: auto;
+  transition: background 0.3s;
+}
+
+.main-content h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #0a0a23;
+  border-bottom: 3px solid #9b59b6;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.main-content > div {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ==============================
+   Form Elements
+============================== */
+.main-content input,
+.main-content select {
+  display: block;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  width: 320px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.main-content input:focus,
+.main-content select:focus {
+  border: 1px solid #9b59b6;
+  outline: none;
+  box-shadow: 0 0 6px rgba(155, 89, 182, 0.4);
+}
+
+/* ==============================
+   Buttons
+============================== */
+.main-content button {
+  margin-right: 14px;
+  margin-top: 10px;
+  padding: 12px 22px;
+  background: #9b59b6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.main-content button:hover {
+  background: #8e44ad;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.main-content button.secondary {
+  background: #3498db;
+}
+
+.main-content button.secondary:hover {
+  background: #2980b9;
+}
+
+/* ==============================
+   Lists
+============================== */
+.main-content ul {
+  margin: 20px 0;
+  padding-left: 20px;
+}
+
+.main-content ul li {
+  margin: 6px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 10px;
+}
+
+.main-content ul li::before {
+  content: "•";
+  color: #9b59b6;
+  font-weight: bold;
+  position: absolute;
+  left: -10px;
+}
+
+/* ==============================
+   Responsive
+============================== */
+@media (max-width: 900px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 15px;
+  }
+
+  .sidebar h2 {
+    display: none;
+  }
+
+  .sidebar ul {
+    display: flex;
+    gap: 10px;
+  }
+
+  .sidebar ul li {
+    flex: 1;
+    text-align: center;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}
+
+/* ==============================
+   Welcome Section
+============================== */
+.welcome-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.welcome-section h2 {
+  margin-bottom: 40px;
+}
+
+.welcome-image {
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ==============================
+   Animations
+============================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==============================
+   Dashboard Layout
+============================== */
+.admin-dashboard {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #0a0a23, #1b1b3a);
+  color: white;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.content {
+  flex: 1;                 /* Take full remaining space */
+  padding: 40px;
+  background: #f4f4f9;
+  overflow-y: auto;
+}
